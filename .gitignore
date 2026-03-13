@@ -1,0 +1,65 @@
+
+---
+
+## .gitignore
+
+```gitignore
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Cobertura
+coverage/
+
+# Build
+dist/
+build/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+# Archivos de editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de nodemon
+.nodemon/
+
+# Archivos de sistema operativo
+desktop.ini
+
+# Archivos de certificados o claves
+*.pem
+*.key
+*.crt
+
+# Archivos de backup
+*.sql
+*.bak
+*.backup
+
+# Archivos de pruebas locales
+*.sqlite
+*.sqlite3
